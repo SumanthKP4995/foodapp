@@ -1,3 +1,31 @@
 body {
     font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 8px;
+}
+
+/* Headings */
+h2, h3, h4 {
+    font-weight: bold;
+}
+
+/* List Items */
+.list-group-item {
+    border-radius: 8px;
+    margin-bottom: 10px;
 }

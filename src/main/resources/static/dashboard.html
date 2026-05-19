@@ -1,32 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Dashboard</title>
 
-    https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+          rel="stylesheet">
 </head>
 
-<body>
+<body class="bg-light">
 
+<!-- Navbar -->
 <nav class="navbar navbar-dark bg-dark p-3">
-    <span class="navbar-brand">Food App</span>
-    <button class="btn btn-danger" onclick="logout()">Logout</button>
+
+    <div class="container-fluid">
+
+        <span class="navbar-brand">Food App</span>
+
+        <button class="btn btn-danger"
+                onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
 </nav>
 
+<!-- Main Content -->
 <div class="container mt-4">
 
-    <h2>Dashboard</h2>
+    <h2 class="mb-4">Dashboard</h2>
 
-    restaurants.htmlManage Restaurants</a>
-    orders.htmlManage Orders</a>
+    <div class="d-grid gap-3">
+
+        <a href="restaurants.html"
+           class="btn btn-primary">
+            Manage Restaurants
+        </a>
+
+        <a href="orders.html"
+           class="btn btn-success">
+            Manage Orders
+        </a>
+
+    </div>
 
 </div>
 
+<!-- JavaScript -->
 <script>
+
     function logout() {
         localStorage.removeItem("token");
         window.location.href = "index.html";
     }
+
 </script>
 
 </body>
